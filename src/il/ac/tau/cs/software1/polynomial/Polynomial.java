@@ -33,12 +33,11 @@ public class Polynomial {
 		}
 
 	}
+	// returns the degree based on a coefficient array
 	private static int DegreeUpdater(double[] coefficients){
-		int currDegree=0;
-		for(int i=0;i<coefficients.length;i++){
-			if(coefficients[i]!=0)
-				currDegree++;
-		}
+		int currDegree=coefficients.length-1;
+		while(currDegree>0 && coefficients[currDegree]==0)
+			currDegree--;
 		return currDegree;
 	}
 	/*
